@@ -1,0 +1,90 @@
+.main-box {
+  width: 100%;
+  height: 100vh;
+  background: radial-gradient(circle at center, #0b021b 40%, #000000 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.my-box {
+  background: linear-gradient(135deg, #6c4cf7, #4a2fd9);
+  color: white;
+  width: 500px;
+  height: 500px;
+  border-radius: 20px;
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 0 50px #6c4cf7;
+  animation: floatBox 3s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+.my-box:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 70px #9b7bff;
+}
+
+h1 {
+  font-size: 52px;
+  margin-bottom: 20px;
+  text-shadow: 0 0 20px #ffffff;
+  animation: glowText 2s ease-in-out infinite alternate;
+}
+
+p {
+  font-size: 22px;
+  color: #fff;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.start-btn {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  font-style: italic;
+  font-weight: bold;
+  background-color: #000000;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  letter-spacing: 1px;
+  box-shadow: 0 0 10px white;
+  transition: all 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #6c4cf7;
+  color: white;
+  border: 1px solid white;
+  box-shadow: 0 0 25px #6c4cf7;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+@keyframes glowText {
+  from {
+    text-shadow: 0 0 10px #6c4cf7, 0 0 20px #6c4cf7, 0 0 30px #6c4cf7;
+  }
+  to {
+    text-shadow: 0 0 20px #bdaaff, 0 0 30px #8a66ff, 0 0 40px #4a2fd9;
+  }
+}
+
+@keyframes floatBox {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
